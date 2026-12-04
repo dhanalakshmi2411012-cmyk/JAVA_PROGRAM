@@ -1,0 +1,6 @@
+
+public class Main {
+	public static void main(String[] args) {
+	   System.out.println("Name:dhana\n rollno:12\n dept:AI&DS");
+}
+}

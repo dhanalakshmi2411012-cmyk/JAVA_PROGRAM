@@ -1,0 +1,10 @@
+
+public class Main {
+	public static void main(String[] args) {
+		System.out.println("English:91");
+		System.out.println("Tamil:90");
+		System.out.println("Maths:99");
+		System.out.println("Physics:96");
+		System.out.println("chemistry:98");
+}
+}
